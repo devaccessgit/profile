@@ -22,9 +22,7 @@
     --shadow: 0 10px 25px rgba(17, 12, 46, 0.1);
 }
 
-*,
-*::before,
-*::after {
+*, *::before, *::after {
     box-sizing: border-box;
 }
 
@@ -440,71 +438,9 @@ a {
     padding: 1.5rem;
 }
 
-.contact-card {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.5rem;
-    padding: 2.5rem;
-    border-radius: 28px;
-    border: 1px solid var(--stroke);
-    background: linear-gradient(120deg, rgba(124, 93, 255, 0.2), rgba(32, 201, 151, 0.15));
-}
-
-.contact-actions {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-
-.contact-meta {
-    color: var(--text-secondary);
-}
-
-.about-hero {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
-    align-items: start;
-}
-
-.detail-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1rem;
-    margin-top: 1.5rem;
-}
-
-.detail-grid article {
-    border: 1px solid var(--stroke);
-    border-radius: 20px;
-    padding: 1rem 1.2rem;
-    background: var(--bg-card);
-}
-
-.detail-label {
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-    margin: 0;
-}
-
-.detail-value {
-    margin: 0.3rem 0 0;
-    font-size: 1.05rem;
-    font-weight: 600;
-}
-
-.about-panel {
-    border: 1px solid var(--stroke);
-    border-radius: 24px;
-    padding: 2rem;
-    background: linear-gradient(140deg, rgba(124, 93, 255, 0.25), rgba(32, 201, 151, 0.25));
-}
-
+.projects-grid .cards-grid,
 .values-grid .cards-grid,
-.certifications-grid .cert-list,
-.projects-grid .cards-grid {
+.certifications-grid .cert-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 1.25rem;
@@ -516,6 +452,14 @@ a {
     border-radius: 20px;
     padding: 1.5rem;
     background: var(--bg-card);
+}
+
+.cert-code {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin: 0 0 0.5rem;
 }
 
 .info-panel .info-grid {
@@ -541,21 +485,23 @@ a {
     color: var(--text-secondary);
 }
 
-.cert-code {
-    text-transform: uppercase;
-    letter-spacing: 0.2em;
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-    margin: 0 0 0.5rem;
+.contact-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    padding: 2.5rem;
+    border-radius: 28px;
+    border: 1px solid var(--stroke);
+    background: linear-gradient(120deg, rgba(124, 93, 255, 0.2), rgba(32, 201, 151, 0.15));
 }
 
-.talk-list ul {
-    list-style: none;
-    padding: 0;
-    margin: 1rem 0 0;
+.contact-actions {
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
+    gap: 1rem;
+}
+
+.contact-meta {
     color: var(--text-secondary);
 }
 
@@ -574,6 +520,16 @@ a {
     gap: 1.5rem;
 }
 
+.talk-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    color: var(--text-secondary);
+}
+
 @media (max-width: 1024px) {
     .app-header {
         grid-template-columns: 1fr;
@@ -585,11 +541,11 @@ a {
         flex-wrap: wrap;
     }
 
-    .detail-grid {
-        grid-template-columns: 1fr;
-    }
-
     .app-shell {
         padding: 1.5rem;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
     }
 }
