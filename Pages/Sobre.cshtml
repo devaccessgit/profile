@@ -1,0 +1,116 @@
+@page
+@model SobreModel
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<section class="section-card about-hero">
+    <div>
+        <p class="eyebrow" data-i18n="aboutHero.eyebrow">Quem sou</p>
+        <h1 data-i18n="aboutHero.title">Muito além do código</h1>
+        <p class="hero-lead" data-i18n="aboutHero.lead">
+            @Model.BioResumo
+        </p>
+        <div class="detail-grid">
+            <article>
+                <p class="detail-label" data-i18n="aboutHero.locationLabel">Base</p>
+                <p class="detail-value">@Model.CidadeAtual</p>
+            </article>
+            <article>
+                <p class="detail-label" data-i18n="aboutHero.languagesLabel">Idiomas</p>
+                <p class="detail-value" data-i18n="@Model.HeroLanguagesKey">
+                    @Model.HeroLanguagesPt
+                </p>
+            </article>
+            <article>
+                <p class="detail-label" data-i18n="aboutHero.focusLabel">Foco atual</p>
+                <p class="detail-value" data-i18n="aboutHero.focusValue">Full stack industrial & IA aplicada</p>
+            </article>
+        </div>
+    </div>
+    <div class="about-panel">
+        <p class="panel-title" data-i18n="aboutHero.panelTitle">Manifesto de atuação</p>
+        <ul class="panel-list">
+            <li data-i18n="aboutHero.panelItem1">Projetos com propósito claro e métricas acompanháveis.</li>
+            <li data-i18n="aboutHero.panelItem2">Time alinhado e autonomia para entregar com confiança.</li>
+            <li data-i18n="aboutHero.panelItem3">Ciclos de feedback curtos e aprendizado contínuo.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="timeline section-card textual-timeline">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutJourney.eyebrow">Trajetória</p>
+        <h2 data-i18n="aboutJourney.title">Experiências que moldaram minha visão</h2>
+    </div>
+    <ol class="timeline-list">
+        @foreach (var item in Model.Trajetoria)
+        {
+            <li>
+                <div class="timeline-node"></div>
+                <div>
+                    <h3 data-i18n="@item.RoleKey">@item.RolePt</h3>
+                    <p data-i18n="@item.DescKey">@item.DescPt</p>
+                </div>
+            </li>
+        }
+    </ol>
+</section>
+
+<section class="section-card values-grid">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutValues.eyebrow">Valores</p>
+        <h2 data-i18n="aboutValues.title">Como lidero times e produtos</h2>
+    </div>
+    <div class="cards-grid">
+        @foreach (var value in Model.Valores)
+        {
+            <article>
+                <h3 data-i18n="@value.TitleKey">@value.TitlePt</h3>
+                <p data-i18n="@value.DescKey">@value.DescPt</p>
+            </article>
+        }
+    </div>
+</section>
+
+<section class="section-card certifications-grid">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutCerts.eyebrow">Evolução contínua</p>
+        <h2 data-i18n="aboutCerts.title">Certificações e estudos</h2>
+    </div>
+    <div class="cert-list">
+        @foreach (var cert in Model.Certificacoes)
+        {
+            <article>
+                <p class="cert-code" data-i18n="@cert.CodeKey">@cert.CodePt</p>
+                <p class="cert-desc" data-i18n="@cert.DescKey">@cert.DescPt</p>
+            </article>
+        }
+    </div>
+</section>
+
+<section class="section-card">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutSkills.eyebrow">Ferramentas</p>
+        <h2 data-i18n="aboutSkills.title">Tecnologias que uso no dia a dia</h2>
+    </div>
+    <div class="tag-list">
+        @foreach (var tech in Model.Tecnologias)
+        {
+            <span>@tech</span>
+        }
+    </div>
+</section>
+
+<section class="section-card light-panel talk-list">
+    <div>
+        <p class="eyebrow" data-i18n="aboutTalks.eyebrow">Conteúdo</p>
+        <h2 data-i18n="aboutTalks.title">Tópicos que levo para talks</h2>
+    </div>
+    <ul>
+        @foreach (var topic in Model.TopicosPalestra)
+        {
+            <li data-i18n="@topic.Key">@topic.TextPt</li>
+        }
+    </ul>
+</section>

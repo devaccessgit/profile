@@ -1,0 +1,242 @@
+@page
+@model Microsoft.AspNetCore.Mvc.RazorPages.PageModel
+@{
+    ViewData["Title"] = "Portfólio";
+}
+
+<section class="hero">
+    <div class="hero-text">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Olá, eu sou</p>
+        <h1 data-i18n="hero.title">Gustavo Scotton Gonçalves</h1>
+        <p class="hero-lead" data-i18n="hero.lead">
+            Desenvolvedor full stack e engenheiro de automação com mais de 10 anos unindo .NET, Python, Angular e IA aplicada para integrar operações industriais e experiências digitais.
+        </p>
+        <div class="hero-actions">
+            <a class="btn primary" href="#contato" data-i18n="hero.primaryCta">Vamos conversar</a>
+            <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener noreferrer" data-i18n="hero.secondaryCta">Ver GitHub</a>
+        </div>
+        <div class="hero-stats">
+            <article>
+                <span class="stat-value">10+</span>
+                <span class="stat-label" data-i18n="stats.experience">anos de experiência</span>
+            </article>
+            <article>
+                <span class="stat-value">60+</span>
+                <span class="stat-label" data-i18n="stats.projects">projetos entregues</span>
+            </article>
+            <article>
+                <span class="stat-value">4</span>
+                <span class="stat-label" data-i18n="stats.stacks">idiomas em operação</span>
+            </article>
+        </div>
+    </div>
+    <div class="hero-panel">
+        <p class="panel-title" data-i18n="panel.title">Mapa de atuação</p>
+        <ul class="panel-list">
+            <li>
+                <p data-i18n="panel.item1.title">Soluções híbridas</p>
+                <span data-i18n="panel.item1.caption">Back-end .NET/Python ligados a chão de fábrica</span>
+            </li>
+            <li>
+                <p data-i18n="panel.item2.title">Experiências web</p>
+                <span data-i18n="panel.item2.caption">Angular, React e interfaces orientadas a dados</span>
+            </li>
+            <li>
+                <p data-i18n="panel.item3.title">IA & dados</p>
+                <span data-i18n="panel.item3.caption">Bots, visão computacional e analytics operacionais</span>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section id="sobre" class="section-card">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="about.eyebrow">Background</p>
+        <h2 data-i18n="about.title">Da fábrica ao produto digital</h2>
+    </div>
+    <div class="section-grid two-columns">
+        <p data-i18n="about.paragraph1">
+            Minha carreira conecta desenvolvimento de software e automação industrial: desenho APIs em .NET e Python, crio frentes Angular/React e integro SCADA, PLCs e dados industriais para gerar insights em tempo real.
+        </p>
+        <p data-i18n="about.paragraph2">
+            Hoje na Scania Brasil lidero iniciativas que combinam IA, analytics e aplicações web corporativas, mantendo operações críticas em múltiplas plantas e habilitando decisões mais rápidas para times fabris.
+        </p>
+    </div>
+</section>
+
+<section id="experiencia" class="timeline">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="experience.eyebrow">Experiência</p>
+        <h2 data-i18n="experience.title">Projetando soluções ponta a ponta</h2>
+    </div>
+    <div class="timeline-grid">
+        <article>
+            <span class="period">2024 · Atual</span>
+            <h3 data-i18n="experience.item1.role">Desenvolvimento full stack industrial</h3>
+            <p data-i18n="experience.item1.desc">
+                APIs .NET/Python, Angular e integrações SCADA/PLC com IA aplicada para monitorar sistemas críticos e dar visibilidade em múltiplas plantas.
+            </p>
+        </article>
+        <article>
+            <span class="period">2023 · 2024</span>
+            <h3 data-i18n="experience.item2.role">Automação e comissionamento avançado</h3>
+            <p data-i18n="experience.item2.desc">
+                Programação de PLCs, robôs e ajustes de lógica em campo, assegurando ramp-up seguro em startups industriais de alta disponibilidade.
+            </p>
+        </article>
+        <article>
+            <span class="period">2022 · 2023</span>
+            <h3 data-i18n="experience.item3.role">Projetos IoT & visão computacional</h3>
+            <p data-i18n="experience.item3.desc">
+                Soluções Python/Java, visão computacional e automação descentralizada usando MQTT/HTTP e CodeSys para linhas inteligentes.
+            </p>
+        </article>
+        <article>
+            <span class="period">2015 · 2022</span>
+            <h3 data-i18n="experience.item4.role">Integração de automação & software</h3>
+            <p data-i18n="experience.item4.desc">
+                PLCs, robótica, visão industrial e soluções IoT para manufatura automotiva, desde FATs até documentação técnica.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section id="skills" class="section-card">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="skills.eyebrow">Expertise</p>
+        <h2 data-i18n="skills.title">Onde gero mais impacto</h2>
+    </div>
+    <div class="expertise-grid">
+        <article>
+            <h3 data-i18n="skills.card1.title">Arquitetura & Backend</h3>
+            <p data-i18n="skills.card1.desc">
+                ASP.NET Core, Python FastAPI, integrações com SCADA/PLC, APIs REST e automação de dados industriais com segurança e rastreabilidade.
+            </p>
+            <div class="tag-list">
+                <span>.NET</span><span>C#</span><span>Python</span><span>SQL Server</span><span>MQTT</span>
+            </div>
+        </article>
+        <article>
+            <h3 data-i18n="skills.card2.title">Experiência do usuário</h3>
+            <p data-i18n="skills.card2.desc">
+                Angular, React e TypeScript para criar painéis operacionais, sistemas de handover e automações com notificações Microsoft Teams.
+            </p>
+            <div class="tag-list">
+                <span>Angular</span><span>React</span><span>TypeScript</span><span>Power BI</span><span>Grafana</span>
+            </div>
+        </article>
+        <article>
+            <h3 data-i18n="skills.card3.title">IA & Automação</h3>
+            <p data-i18n="skills.card3.desc">
+                Machine Learning, visão computacional, bots com Teams, Ignition, PLC Siemens/Allen-Bradley e integrações OPC-UA.
+            </p>
+            <div class="tag-list">
+                <span>ML</span><span>Vision</span><span>Ignition</span><span>OPC-UA</span><span>FANUC</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section-card light-panel">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="stack.eyebrow">Stack central</p>
+        <h2 data-i18n="stack.title">Ferramentas que domino no dia a dia</h2>
+    </div>
+    <div class="stack-grid">
+        <article>
+            <h3>Backend</h3>
+            <p data-i18n="stack.backend">
+                ASP.NET Core, Python (FastAPI), serviços REST, integrações Ignition/SCADA, SQL Server e MySQL.
+            </p>
+        </article>
+        <article>
+            <h3>Frontend</h3>
+            <p data-i18n="stack.frontend">
+                Angular, React, TypeScript e componentes web para visualizações operacionais e workflows corporativos.
+            </p>
+        </article>
+        <article>
+            <h3>DevOps & Dados</h3>
+            <p data-i18n="stack.devops">
+                GitHub Actions, contêineres, monitoramento com Grafana/Power BI e integrações com Microsoft Teams.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section-card projects-grid">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="projects.eyebrow">Projetos pessoais</p>
+        <h2 data-i18n="projects.title">IA e automação voltadas a problemas reais</h2>
+    </div>
+    <div class="cards-grid">
+        <article>
+            <h3 data-i18n="projects.item1.title">Monitoramento inteligente</h3>
+            <p data-i18n="projects.item1.desc">
+                Pipeline em Python que valida 16 sistemas corporativos, gera logs, aplica checagens funcionais e dispara alertas via Microsoft Teams automaticamente.
+            </p>
+        </article>
+        <article>
+            <h3 data-i18n="projects.item2.title">Central de handover</h3>
+            <p data-i18n="projects.item2.desc">
+                Aplicação Angular/TypeScript para registrar turnos, anexar evidências e publicar cards estruturados em canais Teams.
+            </p>
+        </article>
+        <article>
+            <h3 data-i18n="projects.item3.title">Bot de conhecimento</h3>
+            <p data-i18n="projects.item3.desc">
+                Assistente integrado ao Teams que consulta bases internas e responde dúvidas sobre processos, sistemas e requisições.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section-card info-panel">
+    <div class="section-heading">
+        <p class="eyebrow" data-i18n="info.eyebrow">Formação & idiomas</p>
+        <h2 data-i18n="info.title">Base acadêmica e atuação global</h2>
+    </div>
+    <div class="info-grid">
+        <article>
+            <h3 data-i18n="info.education">Formação</h3>
+            <ul>
+                <li data-i18n="info.education.item1">Engenharia de Controle e Automação (2013–2017)</li>
+                <li data-i18n="info.education.item2">MBA em Gestão de Projetos (2019–2020)</li>
+                <li data-i18n="info.education.item3">Técnico Eletricista de Manutenção (2009–2011)</li>
+            </ul>
+        </article>
+        <article>
+            <h3 data-i18n="info.languages">Idiomas</h3>
+            <ul>
+                <li data-i18n="info.languages.item1">Português · nativo</li>
+                <li data-i18n="info.languages.item2">Espanhol · avançado</li>
+                <li data-i18n="info.languages.item3">Inglês · intermediário</li>
+                <li data-i18n="info.languages.item4">Italiano · iniciante</li>
+            </ul>
+        </article>
+        <article>
+            <h3 data-i18n="info.global">Experiência internacional</h3>
+            <p data-i18n="info.global.desc">
+                Projetos e comissionamentos no Chile, conectando sistemas industriais e treinando times locais.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section id="contato" class="contact-card">
+    <div>
+        <p class="eyebrow" data-i18n="contact.eyebrow">Parcerias</p>
+        <h2 data-i18n="contact.title">Disponível para novos desafios</h2>
+        <p data-i18n="contact.subtitle">
+            Vamos desenhar a próxima solução juntos? Apoio como full stack, engenheiro de automação ou consultor em IA aplicada à indústria.
+        </p>
+    </div>
+    <div class="contact-actions">
+        <a class="btn primary" href="mailto:gustavoscotton@hotmail.com" data-i18n="contact.primaryCta">Enviar email</a>
+        <a class="btn ghost" href="https://cal.com" target="_blank" rel="noopener noreferrer" data-i18n="contact.secondaryCta">Agendar call</a>
+        <div class="contact-meta">
+            <p data-i18n="contact.location">São Paulo · +55 11 94237-8509</p>
+            <p data-i18n="contact.response">Tempo médio de resposta: 24h</p>
+        </div>
+    </div>
+</section>
